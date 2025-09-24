@@ -24,7 +24,6 @@ APP_DIR = os.path.abspath(os.path.join(BASE_DIR, "app"))
 sys.path.append(BASE_DIR)  
 sys.path.append(APP_DIR)   
 
-# Agora importamos a Base e os models
 from app.db.base import Base  
 
 from app.db.models import users as _users  

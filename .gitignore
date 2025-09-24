@@ -1,0 +1,60 @@
+# --- Python / FastAPI ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.cache/
+__pypackages__/
+
+# --- Virtual envs ---
+.venv/
+venv/
+ENV/
+env/
+
+# --- Config/Segredos ---
+.env
+.env.*
+!*.example            # deixe arquivos exemplo versionados (ex.: .env.example)
+
+# --- Logs & coverage ---
+*.log
+logs/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# --- Type checkers / linters ---
+.mypy_cache/
+.pyright/
+ruff_cache/
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.code-workspace
+
+# --- SO / lixo de sistema ---
+.DS_Store
+Thumbs.db
+
+# --- Alembic ---
+# ATENÇÃO: mantenha 'alembic/' versionado (env.py e versions/).
+# Se seu alembic.ini tiver senha local, você pode ignorá-lo e versionar um exemplo:
+/alembic.ini
+!alembic.ini.example
+
+# --- Banco local opcional ---
+# (Não usamos SQLite, mas se alguém testar localmente, evita sujeira)
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Uploads locais (se viermos a salvar imagens no servidor) ---
+uploads/
+media/
+storage/

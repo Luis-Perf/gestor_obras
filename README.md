@@ -1,6 +1,6 @@
 # Objetivo
 
-Criar um backend simples, bem estruturado e organizado para gestão de obras. Feito em FastAPI, com SQLAlchemy (ORM), PostgreSQL e migrações via Alembic. Autenticação via JWT e senhas com bcrypt.
+Criação de um backend simples, bem estruturado e organizado para gestão de obras. Feito em FastAPI, com SQLAlchemy (ORM), PostgreSQL e migrações via Alembic. Autenticação via JWT e senhas com bcrypt.
 
 ---
 
